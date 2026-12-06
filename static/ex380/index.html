@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EX380 Test Prep | Red Hat Study</title>
+  <link rel="stylesheet" href="./lab.css">
+  <script type="module" src="./lab.js"></script>
+</head>
+<body>
+  <header class="top"><a href="../">← RHCSA Practice</a><span>RED HAT STUDY</span></header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">EX380 / OPENSHIFT ADMINISTRATION</p>
+      <h1 id="page-title">Hands-on test prep</h1>
+      <p>Work on a disposable OpenShift lab cluster. Read the brief, make the changes with <code>oc</code>, and prove the end state before opening the walkthrough.</p>
+      <p class="note">Unofficial practice, not real exam content. These labs need a separate cluster and the fixtures named in each brief. The app does not connect to or grade your cluster.</p>
+      <p class="note"><a href="https://www.redhat.com/en/services/training/ex380-red-hat-certified-advanced-system-administrator-in-openshift-exam">Red Hat exam objectives</a> · Multiple exam versions are in use: check the one booked in your Red Hat LMS.</p>
+      <div class="controls">
+        <p id="progress" role="status">Loading labs…</p>
+        <div class="timer">
+          <output id="timer" aria-label="Time remaining">04:00:00</output>
+          <button type="button" id="start">Start 4-hour timer</button>
+          <button type="button" id="reset" hidden>Reset timer</button>
+        </div>
+      </div>
+    </section>
+    <nav id="lab-nav" aria-label="Jump to a lab"></nav>
+    <div id="labs"></div>
+    <noscript>Enable JavaScript to open the lab briefs and track progress.</noscript>
+  </main>
+</body>
+</html>
